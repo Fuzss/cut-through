@@ -1,0 +1,8 @@
+{
+  "cutthrough.configuration.section.cutthrough.client.toml": "%s Client Settings",
+  "cutthrough.configuration.section.cutthrough.client.toml.title": "%s Client Configuration",
+  "cutthrough.configuration.target_alive_only": "Target Alive Only",
+  "cutthrough.configuration.target_alive_only.button": "Edit",
+  "cutthrough.configuration.target_alive_only.tooltip": "§eOnly allow targeting alive entities, as opposed to entities that have already died and only remain to render a death animation. Greatly helps in combat as dead entities will no longer absorb hits.§r\n§6Default Value: true§r",
+  "cutthrough.configuration.title": "%s Configuration"
+}
