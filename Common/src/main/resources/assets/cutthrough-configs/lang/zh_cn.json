@@ -1,0 +1,8 @@
+{
+  "cutthrough.configuration.section.cutthrough.client.toml": "%s 客户端设置",
+  "cutthrough.configuration.section.cutthrough.client.toml.title": "%s 客户端配置",
+  "cutthrough.configuration.target_alive_only": "仅瞄准存活实体",
+  "cutthrough.configuration.target_alive_only.button": "编辑",
+  "cutthrough.configuration.target_alive_only.tooltip": "§e仅允许瞄准存活的实体，而不是已经死亡、仅剩死亡动画的实体。这在战斗中大有帮助，因为已死亡的实体将不再吸收攻击。§r\n§6默认值：true§r",
+  "cutthrough.configuration.title": "%s 配置"
+}
